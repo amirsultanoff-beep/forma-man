@@ -33,7 +33,7 @@ export default function Home() {
 
 function Start({ onChoose }: { onChoose:(r:Route)=>void }) {
   return <section className="start-screen">
-    <div className="welcome-icon">👋</div><p className="step-caption">ДОБРО ПОЖАЛОВАТЬ</p><h1>Что ты хочешь сделать?</h1><p className="lead">Выбери одну задачу. Остальное мы покажем по шагам.</p>
+    <div className="welcome-icon">👋</div><p className="step-caption">ДОБРО ПОЖАЛОВАТЬ</p><h1>Что ты хочешь сделать? *</h1><p className="lead">Выбери одну задачу. Остальное мы покажем по шагам.</p>
     <div className="choice-grid">
       <button className="choice-card blue" onClick={() => onChoose('day')}><span className="choice-icon">◷</span><div><b>Посчитать мой день</b><p>Добавить еду, шаги и увидеть итоговый баланс калорий</p></div><i>→</i></button>
       <button className="choice-card green" onClick={() => onChoose('plan')}><span className="choice-icon">↘</span><div><b>Составить план похудения</b><p>Указать цель и получить персональную программу</p></div><i>→</i></button>
